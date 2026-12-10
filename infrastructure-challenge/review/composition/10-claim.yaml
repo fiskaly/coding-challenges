@@ -1,0 +1,10 @@
+apiVersion: ledger.example.org/v1alpha1
+kind: LedgerConfig
+metadata:
+  name: ledger
+  namespace: default
+spec:
+  parameters:
+    owner: platform-team
+  compositionRef:
+    name: ledgerconfigs.ledger.example.org
