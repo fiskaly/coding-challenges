@@ -9,3 +9,4 @@ Challenges are intended for the following "skill-levels" and domains of expertis
 - signing-service-challenge-go: Mid / Senior Backend developer
 - signing-service-challenge-ts: Mid / Senior Backend developer
 - sre-challenge: SRE all levels. Implementations and expectations will vary for each skill-level
+- security-challenge: Senior Security Engineer (Application & Platform Security)
