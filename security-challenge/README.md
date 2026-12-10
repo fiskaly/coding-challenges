@@ -90,6 +90,26 @@ One page, `ASSURANCE.md`: you are buying a penetration test for this system. Sco
 - `ASSURANCE.md` states what you would refuse to pay for
 - a single write still returns 201
 
+## How You Will Be Assessed
+
+Six things, and you will see the same written evaluation we use:
+
+1. **Threat modelling** — whether your model would change what someone builds.
+2. **Controls as code** — whether a control is enforced, not merely described.
+3. **Prioritisation and cost** — whether your ordering survives a limited week.
+4. **Assurance** — whether what you buy tests the risk you actually have.
+5. **Detection and incident readiness** — whether an attack would be noticed and answered.
+6. **Writing and influence** — whether a decision note makes a decision.
+
+No score. No ranking. No automated decision. You will receive the same written
+evaluation the hiring manager sees, at least 24 hours before we speak, and you
+can correct anything in it.
+
+## Time
+
+We expect this to take about four focused hours. You have five days from
+receipt. If you need longer, ask — it is not held against you.
+
 ## Reflection
 
 Submit a short written reflection with your work:
