@@ -130,10 +130,10 @@ two answers.
 Six things, and you will see the same written evaluation we use:
 
 1. **Change safety** — whether someone else could execute your plan and stop it safely.
-2. **Diagnosis** — how you separate cause from coincidence in a timeline.
+2. **Diagnosis of a failed change** — how you separate cause from coincidence in a timeline.
 3. **Capacity and risk** — whether you can say what happens to whom, and when you would know.
-4. **Standardisation** — whether your fix removes the need for a human, or just this incident.
-5. **Communication** — whether a non-engineer knows what is happening and what to do.
+4. **Standardisation and automation** — whether your fix removes the need for a human, or just this incident.
+5. **Stakeholder communication** — whether a non-engineer knows what is happening and what to do.
 6. **What you refuse** — the lines you hold, and the cost you accept for holding them.
 
 No score. No ranking. No automated decision. You will receive the same written
