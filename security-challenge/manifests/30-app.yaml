@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ledger
+  namespace: ledger
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: ledger }
+  template:
+    metadata:
+      labels: { app: ledger }
+    spec:
+      containers:
+        - name: ledger
+          image: ledger:dev
+          imagePullPolicy: IfNotPresent
+          env:
+            - { name: DATABASE_URL, value: "postgres://ledger:ledger@postgres:5432/ledger?sslmode=disable" }
+            - { name: OTEL_EXPORTER_OTLP_ENDPOINT, value: "otel-collector:4317" }
+          ports:
+            - { containerPort: 8080 }
+          readinessProbe:
+            httpGet: { path: /healthz, port: 8080 }
+            initialDelaySeconds: 3
+            periodSeconds: 3
+          resources:
+            requests: { cpu: 100m, memory: 64Mi }
+            limits:   { cpu: 500m, memory: 256Mi }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ledger
+  namespace: ledger
+spec:
+  type: NodePort
+  selector: { app: ledger }
+  ports:
+    - { port: 80, targetPort: 8080, nodePort: 30080 }
