@@ -12,7 +12,7 @@
   "author": "Stefan Kohlbacher",
   "license": "ISC",
   "dependencies": {
-    "body-parser": "^1.19.2",
+    "body-parser": "^1.20.9",
     "express": "^4.17.3",
     "http": "^0.0.1-security",
     "http-errors": "^2.0.0"
